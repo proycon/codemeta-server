@@ -1,11 +1,11 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "http://schema.org",
-        "https://w3id.org/software-types",
-        "https://w3id.org/software-iodata"
+        "https://w3id.org/codemeta/4.0",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0",
+        "https://w3id.org/software-iodata/2.0.0"
     ],
-    "@id": "https://github.com/proycon/codemetapy.git",
+    "@id": "https://codeberg.org/proycon/codemetapy.git",
     "@type": "SoftwareSourceCode",
     "applicationCategory": "Software Development",
     "audience": [{
@@ -30,7 +30,7 @@
         "givenName": "Maarten",
         "url": "https://proycon.anaproy.nl"
     },
-    "codeRepository": "https://github.com/proycon/codemetapy.git",
+    "codeRepository": "https://codeberg.org/proycon/codemetapy.git",
     "contributor": {
         "@id": "https://orcid.org/0000-0002-1046-0006",
         "@type": "Person",
@@ -43,7 +43,7 @@
         "url": "https://proycon.anaproy.nl"
     },
     "dateCreated": "2022-03-22",
-    "dateModified": "2025-08-18",
+    "dateModified": "2026-12-08",
     "description": "Web API serving codemeta software metadata using codemeta and schema.org, provides a SPARQL endpoint and also offers a human web-interface ",
     "developmentStatus": [ "https://www.repostatus.org/#active", "https://w3id.org/research-technology-readiness-levels#Level7ReleaseCandidate" ],
 	"funding": [
@@ -58,7 +58,7 @@
         }
 	],
     "identifier": "codemeta-server",
-    "issueTracker": "https://github.com/proycon/codemeta-server/issues",
+    "issueTracker": "https://codeberg.org/proycon/codemeta-server/issues",
     "keywords": [
         "metadata",
         "scientific",
@@ -102,15 +102,15 @@
             }
         }
     },
-    "readme": "https://github.com/proycon/codemeta-server/blob/master/README.md",
+    "readme": "https://codeberg.org/proycon/codemeta-server/raw/branch/master/README.md",
     "runtimePlatform": [
-        "Python 3.6",
-        "Python 3.8",
         "Python 3.9",
         "Python 3",
         "Python 3.7",
         "Python 3.10",
-        "Python 3.11"
+        "Python 3.11",
+        "Python 3.12",
+        "Python 3.14"
     ],
     "softwareRequirements": [
         {
@@ -150,6 +150,6 @@
         "name": "codemeta-server",
         "runtimePlatform": "Python 3"
     }],
-    "url": "https://github.com/proycon/codemeta-server.git",
-    "version": "0.5.1"
+    "url": "https://codeberg.org/proycon/codemeta-server.git",
+    "version": "0.6.0"
 }
