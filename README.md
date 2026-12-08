@@ -7,18 +7,18 @@ Codemeta server provides a simple portal to software tools, based on software
 metadata in [codemeta](https://codemeta.github.io) and
 [schema.org](https://schema.org). It is implemented as an in-memory RDF triple
 store and provides an API (including SPARQL endpoint) for querying. It builds
-upon the [codemeta2html](http://github.com/proycon/codemeta2html) and
-[codemetapy](http://github.com/proycon/codemetapy) libraries, which implement
+upon the [codemeta2html](https:/codeberg.org/proycon/codemeta2html) and
+[codemetapy](https://codeberg.org/proycon/codemetapy) libraries, which implement
 most of the functionality. Automatic harvesting of software metadata can be
 accomplished via
-[codemeta-harvester](https://github.com/proycon/codemeta-harvester).
+[codemeta-harvester](https://codeberg.org/proycon/codemeta-harvester).
 
 **Note:** If you want a static site instead of a triple-store backed web application, then 
-you dont need codemeta-server and can just use [codemeta2html](http://github.com/proycon/codemeta2html).
+you dont need codemeta-server and can just use [codemeta2html](https://codeberg.org/proycon/codemeta2html).
 
 Features:
 
-* Web-user interface for end-users (i.e. everything from [codemeta2html](http://github.com/proycon/codemeta2html)):
+* Web-user interface for end-users (i.e. everything from [codemeta2html](https://codeberg.org/proycon/codemeta2html)):
     * rich [RDFa](https://www.w3.org/TR/rdfa-primer/) data (codemeta/schema.org/etc) embedded in the HTML,
       expressing as much of the input linked data as possible. This means though we visualise for humans, we do 
       not sacrifice on machine parsability and semantic interpretability.
@@ -36,7 +36,7 @@ Features:
     * [YASGUI](https://github.com/TriplyDB/YASGUI) front-end for end-users.
 * JSON-LD and turtle serialisations for all data, full support for content negotiation
 * Supports various extensions to codemeta:
-    * [Software Types and Services](https://github.com/proycon/codemetapy#software-types-and-services)
+    * [Software Types and Services](https://codeberg.org/proycon/codemetapy#software-types-and-services)
 
 This software is developed in the scope of the [CLARIAH-PLUS project](https://clariah.nl), a
 `Dockerfile`  for the CLARIAH Tool Discovery pipeline, including both the
@@ -55,7 +55,7 @@ codemeta-server --graph data.json --baseuri http://localhost:8080/ --baseurl htt
 `
 Check ``codemeta-server --help`` for help on all the options.
 
-The file `data.json` is produced by [codemetapy](https://github.com/proycon/codemetapy) (possibly via [codemeta-harvester](https://github.com/proycon/codemeta-harvester) and contains the full linked data graph of all tools you want to show.
+The file `data.json` is produced by [codemetapy](https://codeberg.org/proycon/codemetapy) (possibly via [codemeta-harvester](https://codeberg.org/proycon/codemeta-harvester) and contains the full linked data graph of all tools you want to show.
 Say you have ``codemeta.json`` files for  two resources, then you can use codemetapy to create a graph as follows:
 
 ``
@@ -63,7 +63,7 @@ codemetapy --baseuri http://localhost:8080/ --graph resource1.codemeta.json reso
 ``
 
 If you have no codemeta files at all yet, then still you can use codemetapy (via
-[codemeta-harvester](https://github.com/proycon/codemeta-harvester) to automatically extract metadata from other known schemas.
+[codemeta-harvester](https://codeberg.org/proycon/codemeta-harvester) to automatically extract metadata from other known schemas.
 
 For production scenarios, you'll want to run codemeta-server via WSGI/ASGI, check the Dockerfile in https://github.com/CLARIAH/tool-discovery .
 
