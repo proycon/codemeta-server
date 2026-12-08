@@ -1,3 +1,7 @@
+# v0.6.0 - 2026-12-08
+
+* Updated for codemeta 4
+
 # v0.5.1 - 2025-08-18
 
 * Fixed an XSS vulnerability
